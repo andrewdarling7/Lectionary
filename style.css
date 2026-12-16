@@ -1,0 +1,327 @@
+/* Shared styles for the lectionary pages. */
+:root {
+  --base-font-size: 16px;
+}
+
+html {
+  font-size: var(--base-font-size);
+  scroll-behavior: smooth;
+
+}
+
+body {
+  font-size: 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+[id] {
+  scroll-margin-top: 60px;
+}
+
+h1,
+h3,
+h4,
+h5 {
+  color: red;
+}
+
+h2 {
+  color: white;
+  background-color: red;
+  padding-left: 10px;
+}
+
+h4 {
+  margin-bottom: 0.67em;
+}
+
+h4+.reading-text {
+  margin-top: 0;
+}
+
+.cycle-heading {
+  color: #006fd6;
+  font-size: 1em;
+  margin: 0.83em 0 0;
+}
+
+.reading-option {
+  margin: 0.2em 0 0 0.6em;
+  color: red;
+  font-weight: normal;
+}
+
+.option-or {
+  margin: 0.25em 0 0.25em 1em;
+  font-style: italic;
+  color: red;
+}
+
+.option-marker {
+  color: red;
+}
+
+.right {
+  margin-left: 0.5em;
+  font-size: 0.7em;
+  font-weight: normal;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.reading-text {
+  font-size: 0.9em;
+  font-family: inherit;
+  white-space: pre-wrap;
+  margin: 1em 0;
+}
+
+.lectionary-number {
+  font-size: 1em;
+  margin: 0;
+  font-weight: bold;
+}
+
+.font-size-control {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 15px;
+  border-bottom: 1px solid #999;
+  background: #bbb;
+  font-size: 18px;
+}
+
+.font-size-control-left,
+.font-size-control-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.font-size-control-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.font-size-control label {
+  font-weight: bold;
+}
+
+.font-size-control input[type="range"] {
+  flex: 1;
+  width: 100%;
+  min-width: 180px;
+  accent-color: #9b1c1c;
+}
+
+.font-size-control button {
+  padding: 0.35em 0.7em;
+  border: 0;
+  border-radius: 0.35em;
+  background: #9b1c1c;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.font-size-control button:hover {
+  background: #741515;
+}
+
+.font-size-control button:focus-visible,
+.font-size-control input:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .font-size-control {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .font-size-control-left,
+  .font-size-control-right {
+    gap: 7px;
+  }
+
+  .font-size-control input[type="range"] {
+    min-width: 96px;
+  }
+}
+.section-day-menu {
+  text-align: center;
+  margin: 0.5em 0 1em;
+  font-size: 0.9em;
+}
+
+.section-day-menu p {
+  margin: 0;
+}
+
+.section-day-menu a {
+  white-space: nowrap;
+}
+
+.lectionary-home-links {
+  max-width: 36em;
+  margin: 2em auto;
+  padding-left: 1.4em;
+  line-height: 1.8;
+  font-size: 1.15em;
+}
+
+.lectionary-home-links li {
+  margin: 0.35em 0;
+}
+
+.lectionary-search { max-width: 42em; margin: 1.5em auto 2em; padding: 1em 1.25em; border: 1px solid #bbb; border-radius: .5em; }
+.lectionary-search h2 { text-align: center; margin-top: 0; }
+.lectionary-search form label { display: block; margin-bottom: .4em; font-weight: bold; }
+.lectionary-search-row { display: flex; gap: .5em; }
+.lectionary-search-row input { flex: 1; min-width: 0; padding: .55em; font: inherit; }
+.lectionary-search-row button { padding: .5em .9em; border: 0; border-radius: .35em; background: #9b1c1c; color: white; font: inherit; cursor: pointer; }
+.lectionary-search-results { max-height: 18em; overflow: auto; padding-left: 1.4em; line-height: 1.6; }
+@media (max-width: 600px) { .lectionary-search-row { flex-direction: column; } }
+
+.commons-index-links {
+  text-align: center;
+  margin: 1em auto 2em;
+  line-height: 1.8;
+}
+
+.commons-index-links a {
+  display: block;
+}
+
+.commons-reading-menu {
+  text-align: center;
+  margin: 0.5em 0 1.5em;
+  line-height: 1.8;
+}
+
+.commons-reading-type {
+  margin-bottom: 0.3em;
+  font-size: 1.1em;
+}
+
+.commons-lectionary-number {
+  color: #111;
+}
+
+.commons-reading-text {
+  margin: 0.15em 0 1em 1.25em;
+  padding-left: 0.75em;
+}
+
+.saints-month-index {
+  margin: 1em auto 2em;
+}
+
+.saints-month-index table {
+  width: min(100%, 34em);
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.saints-month-index td {
+  width: 50%;
+  padding: 0.2em 0.5em;
+}
+
+.saints-calendar {
+  width: min(100%, 42em);
+  margin: 0 auto 0.5em;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.saints-calendar td {
+  padding: 0.35em 0.2em;
+  text-align: center;
+}
+
+.saints-movable-links {
+  margin: 0.5em auto 1em;
+  text-align: center;
+  font-size: 0.85em;
+}
+
+.saint-entry-heading {
+  margin-bottom: 0.2em;
+  text-align: center;
+}
+
+.saint-meta {
+  margin: 0 0 0.5em;
+  text-align: center;
+}
+
+.saint-level,
+.saint-note {
+  color: red;
+  font-size: 0.85em;
+}
+
+.saint-note {
+  color: #006fd6;
+}
+
+.saint-readings-guidance {
+  color: red;
+}
+
+.saint-subheading {
+  margin: 0.75em 0 0.2em;
+  text-align: left;
+  font-size: 1.2em;
+}
+
+.saint-entry-heading.optional-memorial {
+  font-style: italic;
+}
+
+.saint-entry-heading.solemnity-entry {
+  font-size: 1.37em;
+}
+
+.saint-level.feast-rank,
+.saint-level.commemoration-rank,
+.saint-level.solemnity-rank {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.saint-level.solemnity-rank {
+  text-decoration: underline;
+}
+
+.saint-lectionary-number {
+  color: #111;
+  font-weight: bold;
+  font-style: normal;
+  text-transform: none;
+  margin-right: 0.2em;
+}

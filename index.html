@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Edition identity is in the lectionary-edition meta tag. Keep this file edition-specific; add a separate edition file if a new U.S. Lectionary translation is approved. -->
+  <meta charset="UTF-8">
+  <meta name="lectionary-edition" content="Lectionary for Mass for Use in the Dioceses of the United States of America, second typical edition (1998/2001), with the 2017 supplement">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lectionary — Index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="font-size-control" role="region" aria-label="Page controls">
+    <div class="font-size-control-left">
+      <label for="fontSizeSlider">Text size</label>
+      <input id="fontSizeSlider" type="range" min="14" max="80" step="1" value="16" aria-describedby="fontSizeHelp">
+      <span id="fontSizeHelp" class="sr-only">Use the slider or arrow keys to adjust page text size.</span>
+    </div>
+    <div class="font-size-control-right">
+      <button type="button" id="backToTopBtn" title="Go to top">Top</button>
+    </div>
+  </div>
+  <main>
+    <h1 id="lectionary-index" style="text-align: center;">LECTIONARY</h1>
+    <section class="lectionary-search" aria-labelledby="search-heading">
+      <h2 id="search-heading">Find a Lectionary entry</h2>
+      <form id="lectionarySearchForm" role="search">
+        <label for="lectionarySearch">Lectionary number or liturgical day</label>
+        <div class="lectionary-search-row">
+          <input id="lectionarySearch" type="search" autocomplete="off" placeholder="244, Wednesday of L3, or OT4 Year C">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <p id="lectionarySearchStatus" aria-live="polite">Search by Lectionary number or liturgical day.</p>
+      <ul id="lectionarySearchResults" class="lectionary-search-results"></ul>
+    </section>
+    <nav aria-label="Lectionary pages">
+      <ul class="lectionary-home-links">
+        <li><a href="lectionary-time.html">Proper of Time</a></li>
+        <li><a href="lectionary-saints.html">Proper of Saints</a></li>
+        <li><a href="lectionary-commons.html">Commons</a></li>
+        <li><a href="lectionary-ritual.html">Ritual Masses</a></li>
+        <li><a href="lectionary-various.html">Masses for Various Needs and Occasions</a></li>
+        <li><a href="lectionary-votive.html">Votive Masses</a></li>
+        <li><a href="lectionary-dead.html">Masses for the Dead</a></li>
+      </ul>
+    </nav>
+  </main>
+  <script src="search-index.js"></script>
+  <script src="search.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

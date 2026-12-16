@@ -1,0 +1,7 @@
+
+  <h4>Gospel</h4>
+    <p class="reading-option">Option 1: <span class="right">CITATIONHERE</span></p>
+      <pre class="reading-text">GOSPELTEXT</pre>
+    <p class="option-or">or:</p>
+    <p class="reading-option">Option 2: <span class="right">CITATIONHERE</span></p>
+      <pre class="reading-text">GOSPELTEXT</pre>
