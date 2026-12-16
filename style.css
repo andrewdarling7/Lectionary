@@ -325,3 +325,14 @@ h4+.reading-text {
   text-transform: none;
   margin-right: 0.2em;
 }
+
+
+.missal-reference {
+  margin: 0 0 0.7em;
+  font-weight: normal;
+}
+
+.missal-reference a {
+  color: #06c;
+  font-weight: normal;
+}
